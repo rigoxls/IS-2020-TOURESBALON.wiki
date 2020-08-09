@@ -21,7 +21,7 @@ proyectos con enfoques tradicionales y ágiles, arquitectura empresarial, seguri
 información y gestión de servicios de TI.
 
 **Role**:
-CEO
+CIO
 
 ### Natalia Leon Cardozo 
 ![](https://fotos-aes.s3.amazonaws.com/nata.JPG)
