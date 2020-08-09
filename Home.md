@@ -42,4 +42,6 @@ Estudiante de especialización de Arquitectura empresarial de software de la Pon
 
 ![](https://fotos-aes.s3.amazonaws.com/rigo.JPG)
 
-Estudiante de especialización de Arquitectura Empresarial de Software .........
+Estudiante de especialización de Arquitectura Empresarial de Software, ingeniero de sistemas, he trabajado con muchos tipos de tecnologías BackEnd y FrontEnd como (NodeJs, Java, PHP, Javascript, Erlang, HTML5, CSS3, Angular, Sql Server, Mysql, Postgres, MongoDb…) y con diferentes tipos de modelos de desarrollo como (Scrum, Kanban). También he trabajado con diferentes tipos de herramientas como (Git, Github, Jira, Asana, PivotalTracker)
+
+Tengo buenas habilidades para comunicar mis ideas en español e inglés.
