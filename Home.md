@@ -21,17 +21,23 @@ proyectos con enfoques tradicionales y ágiles, arquitectura empresarial, seguri
 información y gestión de servicios de TI.
 
 **Role**:
-Arquitecto Empresarial
+CEO
 
 ### Natalia Leon Cardozo 
 ![](https://fotos-aes.s3.amazonaws.com/nata.JPG)
 
 Estudiante de especialización de arquitectura empresarial de software en la Pontificia Universidad Javeriana. Ingeniera de sistemas de la Universitaria Politécnico Grancolombiano y Scrum Master, con experiencia de 7 años en desarrollo, coordinación y liderazgo de equipos de trabajo para proyectos de software empresarial sobre lenguajes de programación java.
 
+**Role**:
+Arquitecto Empresarial
+
 ### Luz Edith Gonzalez Palencia
 ![](https://fotos-aes.s3.amazonaws.com/luz.JPG)
 
 Estudiante de especialización de arquitectura empresarial de software, ingeniera de Sistemas especialista en Ingeniería del software, con amplia experiencia en definición de Políticas, estrategias, procesos, procedimientos y realización de actividades para la contratación y Gestión de Proyectos de Tecnología, Gestión de presupuesto, Compras y Proveedores, Supervisión de contratos, Procesos de Interventoría, sistematización de procesos, levantamiento de requerimientos para el desarrollo y mantenimiento de los sistemas.
+
+**Role**:
+Arquitecto Empresarial
 
 ### Rodrigo Bastidas Martinez 
 
@@ -40,6 +46,9 @@ Estudiante de especialización de arquitectura empresarial de software, ingenier
 Estudiante de especialización de Arquitectura empresarial de software de la Pontificia Universidad Javeriana. Ingeniero de Sistemas de la Universidad Mariana en Pasto, Nariño, Certificación Agile y Scrum Foundation.
 4 Años de experiencia en desarrollo de software en tecnologías Java, C#, Javascript, Python.
 
+**Role**:
+Arquitecto Empresarial
+
 ### Rigoberto Giraldo Carmona
 
 ![](https://fotos-aes.s3.amazonaws.com/rigo.JPG)
@@ -47,3 +56,6 @@ Estudiante de especialización de Arquitectura empresarial de software de la Pon
 Estudiante de especialización de Arquitectura Empresarial de Software, ingeniero de sistemas, he trabajado con muchos tipos de tecnologías BackEnd y FrontEnd como (NodeJs, Java, PHP, Javascript, Erlang, HTML5, CSS3, Angular, Sql Server, Mysql, Postgres, MongoDb…) y con diferentes tipos de modelos de desarrollo como (Scrum, Kanban). También he trabajado con diferentes tipos de herramientas como (Git, Github, Jira, Asana, PivotalTracker)
 
 Tengo buenas habilidades para comunicar mis ideas en español e inglés.
+
+**Role**:
+Arquitecto Empresarial
