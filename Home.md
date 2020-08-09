@@ -40,4 +40,6 @@ Estudiante de especialización de Arquitectura empresarial de software de la Pon
 
 ### Rigoberto Giraldo Carmona
 
+![](https://fotos-aes.s3.amazonaws.com/rigo.jpeg)
+
 Estudiante de especialización de Arquitectura Empresarial de Software .........
