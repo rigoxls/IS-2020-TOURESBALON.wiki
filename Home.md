@@ -20,7 +20,7 @@ certificaciones internacionales en diferentes disciplinas relacionadas como la g
 proyectos con enfoques tradicionales y ágiles, arquitectura empresarial, seguridad de la
 información y gestión de servicios de TI.
 
-**Role**
+**Role**:
 Arquitecto Empresarial
 
 ### Natalia Leon Cardozo 
