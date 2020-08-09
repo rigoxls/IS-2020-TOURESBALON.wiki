@@ -37,7 +37,7 @@ Líder de Desarrollo
 Estudiante de especialización de arquitectura empresarial de software, ingeniera de Sistemas especialista en Ingeniería del software, con amplia experiencia en definición de Políticas, estrategias, procesos, procedimientos y realización de actividades para la contratación y Gestión de Proyectos de Tecnología, Gestión de presupuesto, Compras y Proveedores, Supervisión de contratos, Procesos de Interventoría, sistematización de procesos, levantamiento de requerimientos para el desarrollo y mantenimiento de los sistemas.
 
 **Role**:
-Ingeniera de Requerimientos
+Ingeniera de Requerimientos y Calidad
 
 ### Rodrigo Bastidas Martinez 
 
