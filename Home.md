@@ -25,3 +25,7 @@ información y gestión de servicios de TI.
 ![](https://fotos-aes.s3.amazonaws.com/nata.JPG)
 
 Estudiante de especialización de arquitectura empresarial de software en la Pontificia Universidad Javeriana. Ingeniera de sistemas de la Universitaria Politécnico Grancolombiano y Scrum Master, con experiencia de 7 años en desarrollo, coordinación y liderazgo de equipos de trabajo para proyectos de software empresarial sobre lenguajes de programación java.
+
+### Luz Edith Gonzalez Palencia
+![](https://fotos-aes.s3.amazonaws.com/luz.JPG)
+Estudiante de especialización de arquitectura empresarial de software en la Pontificia Universidad Javeriana. Ingeniera de sistemas de la Universitaria Politécnico Grancolombiano y Scrum Master, con experiencia de 7 años en desarrollo, coordinación y liderazgo de equipos de trabajo para proyectos de software empresarial sobre lenguajes de programación java.
