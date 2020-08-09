@@ -29,7 +29,7 @@ Estudiante de especialización de arquitectura empresarial de software en la Pon
 ### Luz Edith Gonzalez Palencia
 ![](https://fotos-aes.s3.amazonaws.com/luz.JPG)
 
-Estudiante de especialización de arquitectura empresarial de software en la Pontificia Universidad Javeriana. Ingeniera de sistemas de la Universitaria Politécnico Grancolombiano y Scrum Master, con experiencia de 7 años en desarrollo, coordinación y liderazgo de equipos de trabajo para proyectos de software empresarial sobre lenguajes de programación java.
+Ingeniera de Sistemas especialista en Ingeniería del software, con amplia experiencia en definición de Políticas, estrategias, procesos, procedimientos y realización de actividades para la contratación y Gestión de Proyectos de Tecnología, Gestión de presupuesto, Compras y Proveedores, Supervisión de contratos, Procesos de Interventoría, sistematización de procesos, levantamiento de requerimientos para el desarrollo y mantenimiento de los sistemas.
 
 ### Rodrigo Bastidas Martinez 
 
