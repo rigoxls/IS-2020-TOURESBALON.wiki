@@ -3,3 +3,17 @@
 Value Creators
 
 ## Nombre del proyecto
+TOURESBALON
+
+Integrantes
+
+### Carlos Arturo Merchan Herrera 
+
+Ingeniero de Sistemas de la Universidad Nacional de Colombia. Especialista en proyectos
+informáticos de la Universidad Distrital. Master Executive en Gestión de
+Telecomunicaciones y Tecnologías de la Información de la EOI de España. Actualmente cursando
+especialización en arquitectura empresarial de software en la Universidad Javeriana.
+Cuenta con experiencia de 17 años en el sector de Tecnologías de la Información y con
+certificaciones internacionales en diferentes disciplinas relacionadas como la gerencia de
+proyectos con enfoques tradicionales y ágiles, arquitectura empresarial, seguridad de la
+información y gestión de servicios de TI.
