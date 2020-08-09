@@ -9,7 +9,7 @@ Integrantes
 
 ### Carlos Arturo Merchan Herrera 
 
-![](https://fotos-aes.s3.amazonaws.com/carlos.JPG)
+![](https://fotos-aes.s3.amazonaws.com/carlos.JPG =100x20)
 
 Ingeniero de Sistemas de la Universidad Nacional de Colombia. Especialista en proyectos
 informáticos de la Universidad Distrital. Master Executive en Gestión de
