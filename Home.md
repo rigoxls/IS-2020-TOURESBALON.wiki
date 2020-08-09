@@ -29,7 +29,7 @@ CEO
 Estudiante de especialización de arquitectura empresarial de software en la Pontificia Universidad Javeriana. Ingeniera de sistemas de la Universitaria Politécnico Grancolombiano y Scrum Master, con experiencia de 7 años en desarrollo, coordinación y liderazgo de equipos de trabajo para proyectos de software empresarial sobre lenguajes de programación java.
 
 **Role**:
-Arquitecto Empresarial
+Líder de Desarrollo
 
 ### Luz Edith Gonzalez Palencia
 ![](https://fotos-aes.s3.amazonaws.com/luz.JPG)
@@ -37,7 +37,7 @@ Arquitecto Empresarial
 Estudiante de especialización de arquitectura empresarial de software, ingeniera de Sistemas especialista en Ingeniería del software, con amplia experiencia en definición de Políticas, estrategias, procesos, procedimientos y realización de actividades para la contratación y Gestión de Proyectos de Tecnología, Gestión de presupuesto, Compras y Proveedores, Supervisión de contratos, Procesos de Interventoría, sistematización de procesos, levantamiento de requerimientos para el desarrollo y mantenimiento de los sistemas.
 
 **Role**:
-Arquitecto Empresarial
+Ingeniera de Requerimientos
 
 ### Rodrigo Bastidas Martinez 
 
@@ -47,7 +47,7 @@ Estudiante de especialización de Arquitectura empresarial de software de la Pon
 4 Años de experiencia en desarrollo de software en tecnologías Java, C#, Javascript, Python.
 
 **Role**:
-Arquitecto Empresarial
+Arquitecto de Software
 
 ### Rigoberto Giraldo Carmona
 
@@ -58,4 +58,4 @@ Estudiante de especialización de Arquitectura Empresarial de Software, ingenier
 Tengo buenas habilidades para comunicar mis ideas en español e inglés.
 
 **Role**:
-Arquitecto Empresarial
+Líder Técnico
