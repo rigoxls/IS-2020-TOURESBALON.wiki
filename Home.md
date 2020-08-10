@@ -8,10 +8,14 @@ TOURESBALON
 Integrantes
 
 <table>
-<tr><td colspan="2">Carlos Arturo Merchan Herrera </td></tr>
-  <tr>
+<tr><td colspan="2"> </td></tr>
+  <tr>    
     <td width="250"><img src="https://fotos-aes.s3.amazonaws.com/carlos.JPG" width="250"></td>
-    <td>Ingeniero de Sistemas de la Universidad Nacional de Colombia. Especialista en proyectos
+    <td>
+<b>Carlos Arturo Merchan Herrera</b>
+<br/>
+<br/>
+Ingeniero de Sistemas de la Universidad Nacional de Colombia. Especialista en proyectos
 informáticos de la Universidad Distrital. Master Executive en Gestión de
 Telecomunicaciones y Tecnologías de la Información de la EOI de España. Actualmente cursando
 especialización en arquitectura empresarial de software en la Universidad Javeriana.
@@ -26,10 +30,13 @@ información y gestión de servicios de TI.
 </td>
   </tr>
 
-  <tr><td colspan="2"> Natalia Leon Cardozo    </td></tr>
+  <tr><td colspan="2">    </td></tr>
   <tr>
     <td width="250"> <img src="https://fotos-aes.s3.amazonaws.com/nata.JPG" width="250">   </td>
     <td> 
+<b> Natalia Leon Cardozo</b>
+<br/>
+<br/>
 Estudiante de especialización de arquitectura empresarial de software en la Pontificia Universidad Javeriana. Ingeniera de sistemas de la Universitaria Politécnico Grancolombiano y Scrum Master, con experiencia de 7 años en desarrollo, coordinación y liderazgo de equipos de trabajo para proyectos de software empresarial sobre lenguajes de programación java.
 <br/>
 <br/> 
@@ -37,27 +44,41 @@ Estudiante de especialización de arquitectura empresarial de software en la Pon
 </td>
   </tr>
 
-  <tr><td colspan="2"> Luz Edith Gonzalez Palencia  </td></tr>
+  <tr><td colspan="2">   </td></tr>
   <tr>
     <td width="250"> <img src="https://fotos-aes.s3.amazonaws.com/luz.JPG" width="250">  </td>
-    <td> Estudiante de especialización de arquitectura empresarial de software, ingeniera de Sistemas especialista en Ingeniería del software, con amplia experiencia en definición de Políticas, estrategias, procesos, procedimientos y realización de actividades para la contratación y Gestión de Proyectos de Tecnología, Gestión de presupuesto, Compras y Proveedores, Supervisión de contratos, Procesos de Interventoría, sistematización de procesos, levantamiento de requerimientos para el desarrollo y mantenimiento de los sistemas. <br/>
+    <td> 
+<b>Luz Edith Gonzalez Palencia</b>
+<br/>
+<br/>
+
+Estudiante de especialización de arquitectura empresarial de software, ingeniera de Sistemas especialista en Ingeniería del software, con amplia experiencia en definición de Políticas, estrategias, procesos, procedimientos y realización de actividades para la contratación y Gestión de Proyectos de Tecnología, Gestión de presupuesto, Compras y Proveedores, Supervisión de contratos, Procesos de Interventoría, sistematización de procesos, levantamiento de requerimientos para el desarrollo y mantenimiento de los sistemas. <br/>
 <br/>
 <b>Role</b>: Ingeniera de Requerimientos y Calidad</td>
   </tr>
 
-  <tr><td colspan="2"> Rodrigo Bastidas Martinez   </td></tr>
+  <tr><td colspan="2">    </td></tr>
   <tr>
     <td width="250"> <img src="https://fotos-aes.s3.amazonaws.com/rodrigo.JPG" width="250">  </td>
-    <td> Estudiante de especialización de Arquitectura empresarial de software de la Pontificia Universidad Javeriana. Ingeniero de Sistemas de la Universidad Mariana en Pasto, Nariño, Certificación Agile y Scrum Foundation.
+    <td> 
+<b>Rodrigo Bastidas Martinez</b>
+<br/>
+<br/>
+
+Estudiante de especialización de Arquitectura empresarial de software de la Pontificia Universidad Javeriana. Ingeniero de Sistemas de la Universidad Mariana en Pasto, Nariño, Certificación Agile y Scrum Foundation.
 4 Años de experiencia en desarrollo de software en tecnologías Java, C#, Javascript, Python. <br/>
 <br/>
 <b>Role</b>: Arquitecto de Software</td>
   </tr>
 
-  <tr><td colspan="2"> Rigoberto Giraldo Carmona  </td></tr>
+  <tr><td colspan="2">   </td></tr>
   <tr>
     <td width="250"> <img src="https://fotos-aes.s3.amazonaws.com/rigo.JPG" width="250">  </td>
     <td> 
+<b>Rigoberto Giraldo Carmona</b>
+<br/>
+<br/>
+
 Estudiante de especialización de Arquitectura Empresarial de Software, ingeniero de sistemas, he trabajado con muchos tipos de tecnologías BackEnd y FrontEnd como (NodeJs, Java, PHP, Javascript, Erlang, HTML5, CSS3, Angular, Sql Server, Mysql, Postgres, MongoDb…) y con diferentes tipos de modelos de desarrollo como (Scrum, Kanban). También he trabajado con diferentes tipos de herramientas como (Git, Github, Jira, Asana, PivotalTracker) <br/>
 <br/>
 <b>Role</b>: Líder Técnico</td>
