@@ -41,7 +41,7 @@ Ingeniera de Requerimientos y Calidad
 
 ### Rodrigo Bastidas Martinez 
 
-<img src="hthttps://fotos-aes.s3.amazonaws.com/rodrigo.JPG" width="250">
+<img src="https://fotos-aes.s3.amazonaws.com/rodrigo.JPG" width="250">
 
 Estudiante de especialización de Arquitectura empresarial de software de la Pontificia Universidad Javeriana. Ingeniero de Sistemas de la Universidad Mariana en Pasto, Nariño, Certificación Agile y Scrum Foundation.
 4 Años de experiencia en desarrollo de software en tecnologías Java, C#, Javascript, Python.
