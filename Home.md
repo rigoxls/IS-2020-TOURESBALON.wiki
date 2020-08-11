@@ -2,10 +2,7 @@
 
 Value Creators
 
-## Nombre del proyecto
-TOURESBALON
-
-Integrantes
+## Proyecto TOURESBALON
 
 <table>
 
