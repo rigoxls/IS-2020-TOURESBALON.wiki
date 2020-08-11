@@ -1,6 +1,4 @@
-## Nombre de equipo
-
-Value Creators
+## Equipo Value Creators
 
 ## Proyecto TOURESBALON
 
