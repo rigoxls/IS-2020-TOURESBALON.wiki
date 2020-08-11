@@ -16,7 +16,7 @@
 Estudiante de especialización de Arquitectura empresarial de software de la Pontificia Universidad Javeriana. Ingeniero de Sistemas de la Universidad Mariana en Pasto, Nariño, Certificación Agile y Scrum Foundation.
 4 Años de experiencia en desarrollo de software en tecnologías Java, C#, Javascript, Python. <br/>
 <br/>
-<b>Role</b>: Arquitecto de Software</td>
+<b>Role</b>: Desarrollador </td>
   </tr>
 
   <tr><td colspan="2">   </td></tr>
